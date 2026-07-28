@@ -1,0 +1,122 @@
+:root {
+    --bg: #050505;
+    --accent: #ffffff;
+    --border: #222;
+}
+
+body {
+    background: var(--bg);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.app {
+    width: 900px;
+    text-align: center;
+}
+
+.main-title {
+    color: var(--accent);
+    font-weight: 200;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    font-size: 1.6rem;
+}
+
+.control-panel {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    background: #0a0a0a;
+    border: 1px solid var(--border);
+    color: white;
+    padding: 12px;
+    width: 250px;
+    outline: none;
+    font-size: 13px;
+}
+
+button {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ccc;
+}
+
+.vault-container {
+    background: #0a0a0a;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    max-height: 300px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    color: #555;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+td {
+    color: #aaa;
+}
+
+.status-badge {
+    padding: 4px 8px;
+    font-size: 10px;
+    border: 1px solid #444;
+    color: #fff;
+    background: #111;
+    text-transform: uppercase;
+}
+
+.btn-delete {
+    background: #222;
+    color: #ff5555;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #ff5555;
+    color: #000;
+}
+
+.hint {
+    font-size: 10px;
+    color: #555;
+    text-transform: uppercase;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}

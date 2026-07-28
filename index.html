@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>VAULT | Secure Document Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1 class="main-title">VAULT // DOCUMENT REGISTRY</h1>
+
+        <div class="control-panel">
+            <input type="text" id="docName" placeholder="Título del Documento..." autocomplete="off">
+            <input type="text" id="docAuthor" placeholder="Responsable / Área..." autocomplete="off">
+            <button id="addDocBtn">Registrar Documento</button>
+        </div>
+
+        <div class="vault-container">
+            <table id="docTable">
+                <thead>
+                    <tr>
+                        <th>ID / Hash</th>
+                        <th>Documento</th>
+                        <th>Área</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="docList">
+                    <!-- Se llena dinámicamente -->
+                </tbody>
+            </table>
+        </div>
+
+        <p class="hint">Gestión de integridad documental corporativa • Cero dependencias</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
